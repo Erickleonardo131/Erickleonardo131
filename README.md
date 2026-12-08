@@ -7,7 +7,7 @@
 
 ![Role](https://img.shields.io/badge/Intelligent_Computing_Engineering_•_AI_%26_Full--Stack-111827?style=for-the-badge)
 
-Building at the intersection of applied AI, RAG pipelines, and full-stack software.  
+Applied AI • RAG Pipelines • Full-Stack Software  
 Software & AI Engineering Intern • Aguascalientes, México 🇲🇽
 
 ![Followers](https://img.shields.io/github/followers/Erickleonardo131?style=flat-square&label=followers&labelColor=1f2937&color=2563eb)

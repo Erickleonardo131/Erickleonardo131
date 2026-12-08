@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:0f172a&height=170&section=header&text=Erick%20Leonardo%20Ch%C3%A1vez&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Hello%20World!%20%E2%80%94%20AI%20%26%20Software%20Engineering&descAlignY=58&descSize=16" width="100%" />
+  <img src="./banner.png" alt="Banner" width="100%" />
 </div>
+
 
 <div align="center">
 
